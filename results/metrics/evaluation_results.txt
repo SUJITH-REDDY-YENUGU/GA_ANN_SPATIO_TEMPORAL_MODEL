@@ -1,0 +1,4 @@
+Best Params: {'hidden_units': [64, 32], 'dropout': 0.1, 'lr': 0.001}
+RMSE: 0.5777
+MAE: 0.4513
+R²: 0.9986
